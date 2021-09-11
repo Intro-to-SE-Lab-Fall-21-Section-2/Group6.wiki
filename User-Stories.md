@@ -1,4 +1,4 @@
-## Login and Account Creation
+### Login and Account Creation
 
 As a customer, I want to create login Account so I can securely access my Email System
 
@@ -19,6 +19,6 @@ User should be prompted if username entered already exists in the system - error
 "Username taken - please enter another username"
 
 
-## User Inbox
+### User Inbox
 
-## Email Composition and Editing**
+### Email Composition and Editing
