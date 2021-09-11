@@ -3,5 +3,3 @@
 **User Inbox**
 
 **Email Composition and Editing**
-
-**Backend: Account Storage, Service, and Provider**
