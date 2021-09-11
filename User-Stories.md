@@ -1,5 +1,3 @@
-### Login and Account Creation
-
 As a customer, I want to create login Account so I can securely access my Email System
 
 Acceptance Criteria: Input data fields to enter - 1) Username 2) Password 3) Re-enter Password 4) Security question 5) Security answer
@@ -18,7 +16,3 @@ User should be prompted if username entered already exists in the system - error
 
 "Username taken - please enter another username"
 
-
-### User Inbox
-
-### Email Composition and Editing
