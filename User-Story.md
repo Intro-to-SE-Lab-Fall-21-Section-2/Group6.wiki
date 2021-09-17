@@ -1,6 +1,9 @@
+# Description
 As a customer, I want to create login Account so I can securely access my Email System
 
-Acceptance Criteria: Input data fields to enter - 1) Username 2) Password 3) Re-enter Password 4) Security question 5) Security answer
+Acceptance Criteria: 
+Input data fields to enter   
+1) Username 2) Password 3) Re-enter Password 4) Security question 5) Security answer
 
 Username data field specifications - TBD for specifications
 
@@ -15,4 +18,8 @@ All fields are required data fields - error alert should be shown if user clicks
 User should be prompted if username entered already exists in the system - error message
 
 "Username taken - please enter another username"
+
+# Risk
+
+# Priorities
 
