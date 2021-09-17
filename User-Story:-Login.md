@@ -36,4 +36,11 @@ Input data fields to enter
 * Security - account penetrated by party other than intended user
 
 # Priorities
-
+Priorities are given as follows : Must, Could, Should, Might  
+For deferring a task, priority may be set to "Wont"  
+| Task                           | Points  | Priority  |
+| :----------------------------- | :-----: | --------: |
+|  Render user login page        |         |           |
+| Create user account            |         |           |
+| Establish account nomenclature |         |           |
+|  Secure email account          |         |           |
