@@ -10,7 +10,7 @@ The following lists the objectives of the ECS UI effort.
   * Create security questionnaire
     * Require at least 4 characters as answer 
   * Require all fields to be filled out before account create is complete
-    * Present an error prompt when fields are left empty
+    * Present an error prompt when fields are left empty  
 * Establish account nomenclature
   * Enforce username rules
     * example - only alphanumeric, dash, and underscores. Must have leading alphabetical character.
@@ -20,7 +20,7 @@ The following lists the objectives of the ECS UI effort.
 * Secure email account
   * Randomly generate security question after username/password entry during the time of login
 
-**Acceptance Criteria**   
+_Acceptance Criteria_   
 Input data fields to enter   
 1) Username 
 2) Password 
@@ -29,6 +29,7 @@ Input data fields to enter
 5) Security answer
 
 # Risk
+* Security - account penetrated by party other than intended user
 
 # Priorities
 
