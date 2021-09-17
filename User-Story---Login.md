@@ -1,9 +1,20 @@
 # Description
-As a customer, I want to create login Account so I can securely access my Email System
+This user story encompasses the design and development of the login component to the Email Client System (ECS) as it relates to the system.
+User login can be defined as an entry location for system users.  
+The following lists the objectives of the ECS UI effort.
 
-Acceptance Criteria: 
+* Create login account
+* Allow user defined username and password
+* Securely access email account
+* 
+
+**Acceptance Criteria**   
 Input data fields to enter   
-1) Username 2) Password 3) Re-enter Password 4) Security question 5) Security answer
+1) Username 
+2) Password 
+3) Re-enter Password 
+4) Security question 
+5) Security answer
 
 Username data field specifications - TBD for specifications
 
