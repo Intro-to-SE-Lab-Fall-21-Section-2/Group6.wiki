@@ -5,13 +5,20 @@ Login can be defined as an entry location for a system user.
 The following lists the objectives of the ECS UI effort.  
 * Create user account
   * Provide entry for user defined username
+    * Prompt user if username already exist
   * Provide entry for user defined password
-* Securely access email account
+  * Create security questionnaire
+    * Require at least 4 characters as answer 
+  * Require all fields to be filled out before account create is complete
+    * Present an error prompt when fields are left empty
+* Establish account nomenclature
   * Enforce username rules
-    * example - only alphanumeric, dash, and underscores
+    * example - only alphanumeric, dash, and underscores. Must have leading alphabetical character.
   * Hide password entry from nearby spectators
   * Enforce password rules
     * example - at least: 7 characters, 1 numeric, 1 uppercase, 1 lowercase, 1 non-alphanumeric
+* Secure email account
+  * Randomly generate security question after username/password entry during the time of login
 
 **Acceptance Criteria**   
 Input data fields to enter   
@@ -20,20 +27,6 @@ Input data fields to enter
 3) Re-enter Password 
 4) Security question 
 5) Security answer
-
-Username data field specifications - TBD for specifications
-
-Password data field specifications - At least 7 characters, 1 number, 1 uppercase letter, 1 lowercase letter, one special character
-
-Security questions drop-down - TBD for content
-
-Security Answer data field specifications - at least 4 characters
-
-All fields are required data fields - error alert should be shown if user clicks on Submit with any of the fields left blank " cannot be empty"
-
-User should be prompted if username entered already exists in the system - error message
-
-"Username taken - please enter another username"
 
 # Risk
 
