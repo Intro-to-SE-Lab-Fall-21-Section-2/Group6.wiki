@@ -7,6 +7,8 @@ The following lists the objectives of the ECS UI effort.
   * Provide entry for user defined username
   * Provide entry for user defined password
 * Securely access email account
+  * Enforce username rules
+    * example - only alphanumeric, dash, and underscores
   * Hide password entry from nearby spectators
   * Enforce password rules
     * example - at least: 7 characters, 1 numeric, 1 uppercase, 1 lowercase, 1 non-alphanumeric
