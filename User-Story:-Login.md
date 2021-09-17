@@ -3,6 +3,10 @@ This user story encompasses the design and development of the login component to
 Login can be defined as an entry location for a system user.
   
 The following lists the objectives of the ECS UI effort.  
+* Render user login page (this is the site's landing page)
+  * Provide link to create new account
+  * Provide username and password entry fields
+    * Hide password entry from nearby spectators
 * Create user account
   * Provide entry for user defined username
     * Prompt user if username already exist
@@ -10,7 +14,7 @@ The following lists the objectives of the ECS UI effort.
   * Create security questionnaire
     * Require at least 4 characters as answer 
   * Require all fields to be filled out before account create is complete
-    * Present an error prompt when fields are left empty  
+    * Display an error prompt when fields are left empty  
 * Establish account nomenclature
   * Enforce username rules
     * example - only alphanumeric, dash, and underscores. Must have leading alphabetical character.
