@@ -1,12 +1,15 @@
 # Description
-This user story encompasses the design and development of the login component to the Email Client System (ECS) as it relates to the system.
-User login can be defined as an entry location for system users.  
-The following lists the objectives of the ECS UI effort.
-
-* Create login account
-* Allow user defined username and password
+This user story encompasses the design and development of the login component to the Email Client System (ECS) as it relates to the system.  
+Login can be defined as an entry location for a system user.
+  
+The following lists the objectives of the ECS UI effort.  
+* Create user account
+  * Provide entry for user defined username
+  * Provide entry for user defined password
 * Securely access email account
-* 
+  * Hide password entry from nearby spectators
+  * Enforce password rules
+    * example - at least: 7 characters, 1 numeric, 1 uppercase, 1 lowercase, 1 non-alphanumeric
 
 **Acceptance Criteria**   
 Input data fields to enter   
