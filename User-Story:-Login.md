@@ -1,6 +1,6 @@
 # Description
 This user story encompasses the design and development of the login component to the Email Client System (ECS) as it relates to the system.  
-Login can be defined as an entry location for a system user.
+Login can be defined as an entry point for a system user.
 
 **Priority** : High
   
@@ -13,8 +13,6 @@ Login can be defined as an entry location for a system user.
 | :----------------------------: |
 | Render user login page         |
 | Create user account            |
-| Establish account nomenclature |
-| Secure email account           |
 
 * Render user login page (this is the site's landing page)
   * Provide link to create new account
