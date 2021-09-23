@@ -9,12 +9,12 @@ Login can be defined as an entry location for a system user.
 
 **Story Points** : 5
 
-| Objectives                     | Points  | Priority  |
-| :----------------------------- | :-----: | --------: |
-| Render user login page         |    3    | Must      |
-| Create user account            |    8    | Must      |
-| Establish account nomenclature |    3    | Could     |
-| Secure email account           |    1    | Should    |
+| Objectives                     | 
+| :----------------------------: |
+| Render user login page         |
+| Create user account            |
+| Establish account nomenclature |
+| Secure email account           |
 
 * Render user login page (this is the site's landing page)
   * Provide link to create new account
