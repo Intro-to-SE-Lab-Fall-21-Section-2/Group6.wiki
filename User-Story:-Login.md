@@ -1,7 +1,14 @@
 # Description
 This user story encompasses the design and development of the login component to the Email Client System (ECS) as it relates to the system.  
 Login can be defined as an entry location for a system user.
+
+**Priority** : High
   
+**Risk** : Medium
+* Security - account penetrated by party other than intended user
+
+**Story Points** : 5
+
 The following lists the objectives of the ECS UI effort.  
 * Render user login page (this is the site's landing page)
   * Provide link to create new account
@@ -31,9 +38,6 @@ Input data fields to enter
 3) Re-enter Password 
 4) Security question 
 5) Security answer
-
-# Risk
-* Security - account penetrated by party other than intended user
 
 # Priorities
 Priorities are given as follows : Must, Should, Could, Might  
