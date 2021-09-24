@@ -3,26 +3,26 @@
 Thursday, September 23, 2021
 6:16 PM
 
-Eric 
+Eric   
 	• What was done since last meeting?  
-		○ Research Material-UI  
+		* Research Material-UI  
 	• What road blocks are there?  
-		○ none  
+		* none  
 	• What will I do until our next meeting?  
-		○ React-js dev, Class diagrams  
+		* React-js dev, Class diagrams  
 	
-Chris 
+Chris   
 	• What was done since last meeting?  
-		○ Reviewed Sprint Requirements
+		* Reviewed Sprint Requirements
 	• What road blocks are there?  
-		○ none  
+		* none  
 	• What will I do until our next meeting?  
-		○ Sequence diagrams  
+		* Sequence diagrams  
 
-Darrell 
+Darrell   
 	• What was done since last meeting?  
-		○ User stories, assignments  
+		* User stories, assignments  
 	• What road blocks are there?  
-		○ none  
+		* none  
 	• What will I do until our next meeting?  
-		○ Spring Dev  
+		* Spring Dev  
