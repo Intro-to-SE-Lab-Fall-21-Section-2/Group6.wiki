@@ -20,4 +20,3 @@ Backend can be defined as the site managing software.
   * Support client rendering
 
 **Sequence Diagram** :
-/Users/christopherdiaz/Downloads/BackEnd-3.png
