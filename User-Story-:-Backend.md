@@ -13,7 +13,11 @@ Backend can be defined as the site managing software.
 | Create application server program |
 | Handle client connections         |
 
+**Task Breakdown** :
 * Create application server 
   * Develop program for Developer/IT to launch the site from
 * Handle client connections 
   * Support client rendering
+
+**Sequence Diagram** :
+/Users/christopherdiaz/Downloads/BackEnd-3.png
