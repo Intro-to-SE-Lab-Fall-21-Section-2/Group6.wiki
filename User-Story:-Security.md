@@ -26,4 +26,4 @@ Security can be defined as hardening the access to a specific role or user of th
 
 **Sequence Diagram** :
 
-![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/SequenceDiagrams/Security.png)
+![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/Diagrams/Security.png)
