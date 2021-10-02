@@ -30,4 +30,4 @@ Login can be defined as an entry point for a system user.
 
 **Sequence Diagram** :
 
-![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/SequenceDiagrams/Login.png)
+![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/Diagrams/Login.png)
