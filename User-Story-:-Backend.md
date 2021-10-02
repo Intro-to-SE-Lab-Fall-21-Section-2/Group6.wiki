@@ -21,4 +21,4 @@ Backend can be defined as the site managing software.
 
 **Sequence Diagram** :
 
-![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/SequenceDiagrams/BackEnd.png)
+![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/Diagrams/BackEnd.png)
