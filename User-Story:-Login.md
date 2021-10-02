@@ -14,6 +14,7 @@ Login can be defined as an entry point for a system user.
 | Render user login page         |
 | Create user account            |
 
+**Task Breakdown** :
 * Render user login page (this is the site's landing page)
   * Provide link to create new account
   * Provide username and password entry fields
@@ -26,3 +27,7 @@ Login can be defined as an entry point for a system user.
     * Require at least 4 characters as answer 
   * Require all fields to be filled out before account create is complete
     * Display an error prompt when fields are left empty  
+
+**Sequence Diagram** :
+
+![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/SequenceDiagrams/Login.png)
