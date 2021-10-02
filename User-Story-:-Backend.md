@@ -20,4 +20,5 @@ Backend can be defined as the site managing software.
   * Support client rendering
 
 **Sequence Diagram** :
-![alt text](https://github.com/cjd369/Intro-to-SE-Lab-Fall-21-Section-2/Group6/main/SequenceDiagrams/BackEnd.png)
+
+![](https://github.com/Intro-to-SE-Lab-Fall-21-Section-2/Group6/blob/master/SequenceDiagrams/BackEnd.png)
